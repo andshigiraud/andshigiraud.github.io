@@ -4,138 +4,198 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Andshi Giraud — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <nav>
+    <span class="nav-name">AG</span>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#labs">Labs</a>
+      <a href="https://github.com/andshigiraud" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </nav>
+
   <header>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
     <div class="hero">
-      <h1>Andshi Giraud</h1>
-      <p class="tagline">Frontend Developer &mdash; React, JavaScript, Supabase</p>
-      <a class="gh-link" href="https://github.com/andshigiraud" target="_blank" rel="noopener">github.com/andshigiraud</a>
+      <div class="badge">Available for opportunities</div>
+      <h1>Hi, I'm <span class="gradient-text">Andshi Giraud</span></h1>
+      <p class="tagline">Frontend developer building full-stack React apps with modern APIs, real-time databases, and clean UIs.</p>
+      <div class="tech-stack">
+        <span>React</span><span>JavaScript</span><span>Supabase</span><span>Vite</span><span>React Router</span><span>Recharts</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#projects">View Projects</a>
+        <a class="btn-ghost" href="https://github.com/andshigiraud" target="_blank" rel="noopener">GitHub Profile</a>
+      </div>
     </div>
   </header>
 
   <main>
 
-    <section>
+    <section id="projects">
+      <div class="section-label">Featured Work</div>
       <h2>Projects</h2>
       <div class="grid">
 
-        <div class="card">
+        <div class="card featured reveal">
+          <div class="card-top">
+            <div class="card-icon">🌐</div>
+            <div class="card-links">
+              <a href="https://community-post.netlify.app" target="_blank" rel="noopener" class="icon-link" title="Live Demo">↗</a>
+              <a href="https://github.com/andshigiraud/community-posts" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>Community Posts</h3>
-          <p>Full-stack social app with Google auth, posts, comments, and upvotes. Built with React, Supabase, and React Router.</p>
+          <p>Full-stack social platform with Google OAuth, posts, comments, and upvotes. Deployed on Netlify with Supabase as the backend.</p>
           <div class="tags"><span>React</span><span>Supabase</span><span>Google Auth</span><span>React Router</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/community-posts" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://community-post.netlify.app" target="_blank" rel="noopener">Live Demo</a>
-          </div>
+          <div class="live-badge">Live on Netlify</div>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">👾</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/crewmate-manager" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>Crewmate Manager</h3>
-          <p>CRUD app to create and manage crewmates with custom attributes. Features routing and persistent data via Supabase.</p>
+          <p>CRUD application to build and manage crewmates with custom attributes. Features routing and Supabase persistence.</p>
           <div class="tags"><span>React</span><span>Supabase</span><span>React Router</span><span>CRUD</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/crewmate-manager" target="_blank" rel="noopener">GitHub</a>
-          </div>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">📊</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/premier-league-charts" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>Premier League Charts</h3>
-          <p>Interactive data visualizations of Premier League stats using Recharts. Includes detail views and client-side routing.</p>
+          <p>Interactive data visualizations of Premier League statistics using Recharts, with detail views and client-side routing.</p>
           <div class="tags"><span>React</span><span>Recharts</span><span>React Router</span><span>API</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/premier-league-charts" target="_blank" rel="noopener">GitHub</a>
-          </div>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">⚽</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/premier-league-dashboard" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>Premier League Dashboard</h3>
-          <p>Live standings and match results for the Premier League with filtering and real-time data from a football API.</p>
+          <p>Live standings and match results with filtering and real-time data pulled from a football API.</p>
           <div class="tags"><span>React</span><span>API</span><span>Filtering</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/premier-league-dashboard" target="_blank" rel="noopener">GitHub</a>
-          </div>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">🚀</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/nasa-photo-explorer" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>NASA Photo Explorer</h3>
-          <p>Browse NASA's Astronomy Picture of the Day API with a ban list to filter attributes and a browsing history log.</p>
+          <p>Browse NASA's Astronomy Picture of the Day API with a ban list to filter unwanted attributes and a history log.</p>
           <div class="tags"><span>React</span><span>NASA API</span><span>State Management</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/nasa-photo-explorer" target="_blank" rel="noopener">GitHub</a>
-          </div>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">🃏</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/soccer-flashcards" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>Soccer Flashcards</h3>
-          <p>Flip-card trivia game testing soccer knowledge. Cards animate on click to reveal answers.</p>
+          <p>Flip-card trivia game testing soccer knowledge with CSS 3D card animations on click to reveal answers.</p>
           <div class="tags"><span>React</span><span>CSS Animations</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/soccer-flashcards" target="_blank" rel="noopener">GitHub</a>
-          </div>
         </div>
 
-        <div class="card">
-          <h3>Food Truck Favorites</h3>
-          <p>A card grid showcasing local food trucks with details and styling. First React project.</p>
-          <div class="tags"><span>React</span><span>CSS Grid</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/food-truck-favorites" target="_blank" rel="noopener">GitHub</a>
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">🚚</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/food-truck-favorites" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
           </div>
+          <h3>Food Truck Favorites</h3>
+          <p>Card grid showcasing local food trucks with details and responsive layout. First React project.</p>
+          <div class="tags"><span>React</span><span>CSS Grid</span></div>
         </div>
 
       </div>
     </section>
 
-    <section>
+    <section id="labs">
+      <div class="section-label">Additional Work</div>
       <h2>Labs</h2>
-      <div class="grid">
+      <div class="grid grid-5">
 
-        <div class="card">
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">🎲</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/challenge-bets" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>Challenge Bets</h3>
-          <p>Bet-tracking app with persistent storage via Supabase. Create, view, and manage friendly challenges.</p>
+          <p>Bet-tracking app with persistent Supabase storage. Create and manage friendly challenges.</p>
           <div class="tags"><span>React</span><span>Supabase</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/challenge-bets" target="_blank" rel="noopener">GitHub</a>
-          </div>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">📈</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/crypto-charts" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>Crypto Charts</h3>
-          <p>Extends Crypto Hustle with chart visualizations and detail pages for individual coins using React Router.</p>
-          <div class="tags"><span>React</span><span>Recharts</span><span>React Router</span><span>API</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/crypto-charts" target="_blank" rel="noopener">GitHub</a>
-          </div>
+          <p>Extends Crypto Hustle with chart visualizations and detail pages for individual coins.</p>
+          <div class="tags"><span>React</span><span>Recharts</span><span>React Router</span></div>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">₿</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/crypto-hustle" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>Crypto Hustle</h3>
-          <p>Cryptocurrency listing app with live prices, search, and a detail sidebar. Consumes a public crypto API.</p>
+          <p>Live cryptocurrency listing with prices, search, and a detail sidebar from a public API.</p>
           <div class="tags"><span>React</span><span>API</span><span>Search</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/crypto-hustle" target="_blank" rel="noopener">GitHub</a>
-          </div>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">☕</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/barista-drink-trainer" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
+          </div>
           <h3>Barista Drink Trainer</h3>
-          <p>Interactive drink customizer that lets you build a drink and match it against a target order.</p>
+          <p>Interactive drink customizer — build a drink and match it against a target order to win.</p>
           <div class="tags"><span>React</span><span>State Management</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/barista-drink-trainer" target="_blank" rel="noopener">GitHub</a>
-          </div>
         </div>
 
-        <div class="card">
-          <h3>School Calendar</h3>
-          <p>Weekly calendar app for scheduling events. First exploration of React components and state.</p>
-          <div class="tags"><span>React</span><span>Components</span></div>
-          <div class="links">
-            <a href="https://github.com/andshigiraud/school-calendar" target="_blank" rel="noopener">GitHub</a>
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="card-icon">📅</div>
+            <div class="card-links">
+              <a href="https://github.com/andshigiraud/school-calendar" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+            </div>
           </div>
+          <h3>School Calendar</h3>
+          <p>Weekly calendar app for scheduling events — first exploration of React components and state.</p>
+          <div class="tags"><span>React</span><span>Components</span></div>
         </div>
 
       </div>
@@ -144,8 +204,9 @@
   </main>
 
   <footer>
-    <p>Built with HTML &amp; CSS &mdash; <a href="https://github.com/andshigiraud" target="_blank" rel="noopener">andshigiraud</a></p>
+    <p>Andshi Giraud &mdash; <a href="https://github.com/andshigiraud" target="_blank" rel="noopener">github.com/andshigiraud</a></p>
   </footer>
 
+  <script src="main.js"></script>
 </body>
 </html>
