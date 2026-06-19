@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Andshi Giraud — Portfolio</title>
+  <title>Andshi Giraud — Frontend Developer</title>
+  <meta name="description" content="Frontend developer building full-stack React apps with modern APIs, real-time databases, and clean interfaces." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -11,58 +12,81 @@
 </head>
 <body>
 
-  <nav>
-    <span class="nav-name">AG</span>
+  <nav id="nav">
+    <a href="#" class="nav-logo" aria-label="Back to top">AG</a>
     <div class="nav-links">
       <a href="#projects">Projects</a>
       <a href="#labs">Labs</a>
-      <a href="https://github.com/andshigiraud" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://github.com/andshigiraud" target="_blank" rel="noopener noreferrer" class="nav-github">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+        </svg>
+        GitHub
+      </a>
     </div>
   </nav>
 
   <header>
     <div class="orb orb-1"></div>
     <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
     <div class="hero">
-      <div class="badge">Available for opportunities</div>
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
       <h1>Hi, I'm <span class="gradient-text">Andshi Giraud</span></h1>
-      <p class="tagline">Frontend developer building full-stack React apps with modern APIs, real-time databases, and clean UIs.</p>
+      <p class="tagline">Frontend developer building full-stack React apps with modern APIs, real-time databases, and clean interfaces.</p>
       <div class="tech-stack">
         <span>React</span><span>JavaScript</span><span>Supabase</span><span>Vite</span><span>React Router</span><span>Recharts</span>
       </div>
       <div class="hero-cta">
         <a class="btn-primary" href="#projects">View Projects</a>
-        <a class="btn-ghost" href="https://github.com/andshigiraud" target="_blank" rel="noopener">GitHub Profile</a>
+        <a class="btn-ghost" href="https://github.com/andshigiraud" target="_blank" rel="noopener noreferrer">
+          GitHub Profile
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
       </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="scroll-line"></div>
     </div>
   </header>
 
   <main>
 
     <section id="projects">
-      <div class="section-label">Featured Work</div>
-      <h2>Projects</h2>
+      <div class="section-head">
+        <div class="section-label">Featured Work</div>
+        <h2>Projects</h2>
+      </div>
       <div class="grid">
 
         <div class="card featured reveal">
           <div class="card-top">
             <div class="card-icon">🌐</div>
             <div class="card-links">
-              <a href="https://community-post.netlify.app" target="_blank" rel="noopener" class="icon-link" title="Live Demo">↗</a>
-              <a href="https://github.com/andshigiraud/community-posts" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://community-post.netlify.app" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Live demo">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+              <a href="https://github.com/andshigiraud/community-posts" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Community Posts</h3>
           <p>Full-stack social platform with Google OAuth, posts, comments, and upvotes. Deployed on Netlify with Supabase as the backend.</p>
           <div class="tags"><span>React</span><span>Supabase</span><span>Google Auth</span><span>React Router</span></div>
-          <div class="live-badge">Live on Netlify</div>
+          <div class="live-badge"><span class="live-dot"></span>Live on Netlify</div>
         </div>
 
         <div class="card reveal">
           <div class="card-top">
             <div class="card-icon">👾</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/crewmate-manager" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/crewmate-manager" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Crewmate Manager</h3>
@@ -74,7 +98,9 @@
           <div class="card-top">
             <div class="card-icon">📊</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/premier-league-charts" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/premier-league-charts" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Premier League Charts</h3>
@@ -86,7 +112,9 @@
           <div class="card-top">
             <div class="card-icon">⚽</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/premier-league-dashboard" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/premier-league-dashboard" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Premier League Dashboard</h3>
@@ -98,7 +126,9 @@
           <div class="card-top">
             <div class="card-icon">🚀</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/nasa-photo-explorer" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/nasa-photo-explorer" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>NASA Photo Explorer</h3>
@@ -110,7 +140,9 @@
           <div class="card-top">
             <div class="card-icon">🃏</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/soccer-flashcards" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/soccer-flashcards" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Soccer Flashcards</h3>
@@ -122,7 +154,9 @@
           <div class="card-top">
             <div class="card-icon">🚚</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/food-truck-favorites" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/food-truck-favorites" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Food Truck Favorites</h3>
@@ -134,15 +168,19 @@
     </section>
 
     <section id="labs">
-      <div class="section-label">Additional Work</div>
-      <h2>Labs</h2>
-      <div class="grid grid-5">
+      <div class="section-head">
+        <div class="section-label">Additional Work</div>
+        <h2>Labs</h2>
+      </div>
+      <div class="grid">
 
         <div class="card reveal">
           <div class="card-top">
             <div class="card-icon">🎲</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/challenge-bets" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/challenge-bets" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Challenge Bets</h3>
@@ -154,7 +192,9 @@
           <div class="card-top">
             <div class="card-icon">📈</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/crypto-charts" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/crypto-charts" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Crypto Charts</h3>
@@ -166,7 +206,9 @@
           <div class="card-top">
             <div class="card-icon">₿</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/crypto-hustle" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/crypto-hustle" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Crypto Hustle</h3>
@@ -178,7 +220,9 @@
           <div class="card-top">
             <div class="card-icon">☕</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/barista-drink-trainer" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/barista-drink-trainer" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>Barista Drink Trainer</h3>
@@ -190,7 +234,9 @@
           <div class="card-top">
             <div class="card-icon">📅</div>
             <div class="card-links">
-              <a href="https://github.com/andshigiraud/school-calendar" target="_blank" rel="noopener" class="icon-link" title="GitHub">⌥</a>
+              <a href="https://github.com/andshigiraud/school-calendar" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="View source on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
             </div>
           </div>
           <h3>School Calendar</h3>
@@ -204,7 +250,17 @@
   </main>
 
   <footer>
-    <p>Andshi Giraud &mdash; <a href="https://github.com/andshigiraud" target="_blank" rel="noopener">github.com/andshigiraud</a></p>
+    <div class="footer-inner">
+      <span class="footer-logo">AG</span>
+      <p class="footer-name">Andshi Giraud</p>
+      <p class="footer-role">Frontend Developer</p>
+      <div class="footer-divider"></div>
+      <a href="https://github.com/andshigiraud" target="_blank" rel="noopener noreferrer" class="footer-link">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        github.com/andshigiraud
+      </a>
+      <p class="footer-copy">Built with HTML, CSS &amp; JavaScript</p>
+    </div>
   </footer>
 
   <script src="main.js"></script>
